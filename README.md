@@ -4,7 +4,7 @@
 
 - 🔭 Currently building **School ERP & SaaS products** at [KmsOps](https://kmsops.in) and [@MS-LearnSpace-Hub](https://github.com/MS-LearnSpace-Hub)
 - 🌐 Portfolio: [kmsabdul.vercel.app](https://kmsabdul.vercel.app/)
-- 💼 LinkedIn: [in/shaik-kms-abdul6359](https://www.linkedin.com/in/shaik-kms-abdul6359)
+- 💼 LinkedIn: [in/kmsabdul](https://www.linkedin.com/in/shaik-kareemullasha-abdul-latheef-kmsabdul/)
 - 📊 Kaggle: [kaggle.com/kmsabdul](https://www.kaggle.com/kmsabdul)
 
 ---
