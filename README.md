@@ -1,15 +1,11 @@
 <div align="center">
 
-# Shaik Kareemulla Sha Abdul Latheef
+<img src="./banner.svg" width="100%" alt="Shaik Kareemulla Sha Abdul Latheef, Full Stack Developer and AI Engineer">
 
-### Full Stack Developer & AI Engineer
-
-Building multi-tenant SaaS platforms, production School ERP systems and AI automation workflows.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kmsabdul.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://kmsabdul.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shaik-kareemullasha-abdul-latheef-kmsabdul/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/kmsabdul)
-[![KmsOps](https://img.shields.io/badge/KmsOps-111827?style=for-the-badge)](https://kmsops.in)
+[![KmsOps](https://img.shields.io/badge/KmsOps-0D9488?style=for-the-badge)](https://kmsops.in)
 
 </div>
 
@@ -47,7 +43,7 @@ I design and build software that runs real day-to-day operations, from multi-bra
 
 **Frontend and Mobile**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React-0891B2?style=flat-square&logo=react&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -55,9 +51,9 @@ I design and build software that runs real day-to-day operations, from multi-bra
 
 **Backend**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-475569?style=flat-square&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Django](https://img.shields.io/badge/Django-15803D?style=flat-square&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 **Data, Cloud and DevOps**
@@ -65,14 +61,14 @@ I design and build software that runs real day-to-day operations, from multi-bra
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-D97706?style=flat-square)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **AI and Automation**
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-64748B?style=flat-square&logo=ollama&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-5A45FF?style=flat-square)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -84,7 +80,7 @@ I design and build software that runs real day-to-day operations, from multi-bra
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kms-abdul&show_icons=true&hide_border=true&theme=tokyonight)
+![GitHub Stats](./profile/stats.svg)
 
 </div>
 
