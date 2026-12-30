@@ -1,4 +1,3 @@
-# Kms_abdul
 # Hi, I'm Shaik Kareemulla Sha Abdul Latheef 👋
 
 **Full Stack Developer & AI Engineer** building multi-tenant SaaS platforms, production School ERP systems, and AI automation workflows.
